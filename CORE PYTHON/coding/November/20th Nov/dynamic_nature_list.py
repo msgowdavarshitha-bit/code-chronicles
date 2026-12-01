@@ -6,7 +6,6 @@ i=0
 while True:
     n=int(input("Enter the number: "))
     l.insert(i,n)
-
     i+=1
     print("DO you want to continue press 1: ")
     print("DO you want to exit press 2: ")

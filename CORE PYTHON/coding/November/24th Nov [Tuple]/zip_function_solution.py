@@ -8,4 +8,6 @@ print("=========================================================================
 print("If one of the corresponding element is not there solution using zip_longest")
 
 
-# 
+# [('Raama', 10), ('Seetha', 25), ('Bajarangi', '#')]
+#=================================================================================
+# If one of the corresponding element is not there solution using zip_longest

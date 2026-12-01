@@ -4,7 +4,7 @@ def upperCaseCOnvert(s):
     res=""
     for i in range(0,len(s)):
         if "a"<=s[i]<="z":
-            res=res+chr(ord(s[i])-32)
+            res=res+chr(ord(s[i])+32)
         else:
             res=res+s[i]
 

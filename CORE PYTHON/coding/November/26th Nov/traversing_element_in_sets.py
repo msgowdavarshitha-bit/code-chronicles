@@ -6,8 +6,8 @@ for i in s:
 
 print("WHile loop is not supported in a while loop")
 
-s1={10,20,40}
-while i<=len(s1):
-    print(s(i))
-    i+=1
-print("Hi")
+# s1={10,20,40}
+# while i<=len(s1):
+#     print(s(i))
+#     i+=1
+# print("Hi")

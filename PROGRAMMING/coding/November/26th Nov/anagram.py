@@ -9,4 +9,3 @@ print("Anagrams:- given 2 strings are said to be anagram if and only if both str
 #eg2:
 #s1="abcd"  ----> a-1,b-1,c-1,d-1
 #s2="abcc"   ----> a-1,b-1,c-2
-

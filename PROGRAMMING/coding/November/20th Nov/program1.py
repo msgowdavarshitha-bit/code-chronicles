@@ -26,13 +26,14 @@ print(result)
 print("=========================================================")
 
 def toLowerCase_using_arrays(s):
-    
+    #converts string to list
     l1=list(s)
     # print(l1)
 
     for i in range(0,len(l1)):
         if "A"<=l1[i]<="Z":
             l1[i]=chr(ord(l1[i])+32)
+    #convert list to string 
     return "".join(l1)   #join is a in-build function converts any iterable objects into a string
 
 s=input("Enter the string: ")

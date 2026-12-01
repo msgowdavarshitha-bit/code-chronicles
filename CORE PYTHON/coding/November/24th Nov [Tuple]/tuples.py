@@ -27,3 +27,7 @@ print(t3)
 
 t4=tuple()
 print(t4)
+
+#NOTE:- know the difference between them
+
+

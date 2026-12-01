@@ -18,6 +18,7 @@
 # Developer → Writing code Tester → Testing application Manager → Managing team 
 # 
 # Requirements: 
+#
 # 1. Create all three child classes. 
 # 2. Override the work() method in each child class. 
 # 3. Create objects for all three classes. 

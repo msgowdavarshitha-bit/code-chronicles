@@ -32,3 +32,18 @@ print("To return each item one by one from the dictionary:- 'dict.items()'")
 dict={100:"Hi",102:"value1"}
 print(len(dict))
 print(len(dict.keys()))
+print(len(dict.values()))
+
+
+
+print("\nWhen the dictionary is used?")
+#when the occurances of an element need to be maintained
+#Whenever the data need to be stored in "key-value" format
+
+
+#Write  a p to segregate the elements given in a integer array between duplicates and non duplicates(atleast once should be there in a list) and unique
+#eg:- arr=[-1,0,-1,2,45,56,45,-1,45,45]
+
+#duplicates=[-1,45]
+#unique=[0,2,56]
+#non-duplicates=[-1,0,2,45,56]
