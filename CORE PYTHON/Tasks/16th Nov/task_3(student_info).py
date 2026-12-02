@@ -51,3 +51,19 @@ del Student
 print("AFter deletion")
 print("Name of the course: ",s1.course.course_name)
 print("Duration of the course: ",s1.course.duration)
+
+
+
+
+# ENter the name of the student: Varshitha M S
+# Enter the ID of the student: 51
+# Enter the name of the course: Python
+# Enter the course duration: 6
+# +++++++++++++++++++++++++++++++++STUDENT INFORMATION+++++++++++++++++++++++++++++++++
+# Name of the student:  Varshitha M S
+# ID of the student:  51
+# Name of the course:  Python
+# Duration of the course:  6
+# AFter deletion
+# Name of the course:  Python
+# Duration of the course:  6
