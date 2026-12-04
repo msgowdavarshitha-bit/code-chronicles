@@ -31,3 +31,12 @@ for i in range(1,n+1):
             print(chr(64+start+i),end=" ")
     print()
 
+
+
+
+# Enter: 5
+# A J K T U 
+# B I L S V 
+# C H M R W 
+# D G N Q X 
+# E F O P Y 
