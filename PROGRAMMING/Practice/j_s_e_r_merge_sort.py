@@ -4,41 +4,40 @@ def intArr():
         try:
             n=int(input("Enter the element: "))
             l1.append(n)
-        except Exception as e:
+        except ValueError:      
             return l1
 
-def mergeSrt(arr,start,mid,end):
-    i,j=0,mid+1
-    l1=[]
-
-    for i in range(0,end-start+1):
-        if i<=mid and j<=mid:
+def mergeSortMerging(arr,start,mid,end):
+    i,j=start,mid+1
+    res=[]
+    for k in range(start, end+1):
+        if i<=mid and j<=end:
             if arr[i]>arr[j]:
-                l1.append(arr[i])
+                res.append(arr[i])
                 i+=1
             else:
-                l1.append(arr[j])
+                res.append(arr[j])
                 j+=1
         else:
             if i<=mid:
-                l1.append(arr[i])
+                res.append(arr[i])
                 i+=1
-            else:
-                l1.append(arr[j])
+            elif j<=end:
+                res.append(arr[j])
                 j+=1
-    for k in range(0,len(l1)):
-        arr[start]=l1[k]
+
+    for k in range(0,len(res)):
+        arr[start]=res[k]
         start+=1
 
-def merge(arr,start,end):
+def mergeDivision(arr,start,end):
     if start>=end:
         return
     mid=(start+end)//2
-
-    merge(arr,start,mid)
-    merge(arr,mid+1,end)
-    mergeSrt(arr,start,mid,end)
+    mergeDivision(arr,start,mid)       
+    mergeDivision(arr,mid+1,end)      
+    mergeSortMerging(arr,start,mid,end)  
     
-
 arr=intArr()
-merge(arr)
+mergeDivision(arr,0,len(arr)-1)
+print("Sorted array:",arr)

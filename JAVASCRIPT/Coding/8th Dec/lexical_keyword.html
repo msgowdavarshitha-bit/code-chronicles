@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function outer() {
+            var a=10
+            console.log(a)
+            return function inner() {
+                console.log(a)
+                var b=100
+                console.log(b)
+                
+            }
+            // console.log(a)  --> acts as a block scope so it will not print it+
+            // console.log(b)   ---> we cannot access inner function variable inside outer function
+            
+        }
+        let result=outer()
+        result()
+
+    </script>
+    
+</body>
+</html>

@@ -15,6 +15,5 @@
 #Javascript is case sensitive
 #1.firefox--> js engine is 'spider monkey'
 #2.chrome --> vite
-#3.mac---> safari
-#4.chrome--> javascript core
-#5.Microsoft edge--> chakra
+#3.mac---> safari=== javascript core
+#4.Microsoft edge--> chakra
