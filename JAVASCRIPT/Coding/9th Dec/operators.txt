@@ -1,0 +1,59 @@
+Operators in Javascript
+
+1. Arithmetic operators
+a. addition (+)
+b subtraction (-)
+c. Multiplication (*)
+d. Division(/)  -->float division
+e. Floor division (//) 
+f. Exponential (**)
+g. Modulus (%)
+
+
+2.Assignment operators :- Assign the value or the updated value back to the variables
+a. = (assign the value)
+b. += (add and assign)
+c. -= (subtraction and assign)
+d. *= (multiply and assign)
+e. /= (divide and assign)
+f. %= (modulo and assign)
+g. ++ (increment)
+h. --(decrement)
+
+3.Comparison operators
+a. == (equal to) --> Don't care about the type of the data
+b. === (strictly equal to) --> care about the type of the data
+EG:- a=10
+    if a=="10"          == ---> True even though it is false 
+                        === ---> False since integer value of 10 is not equal to string 10
+
+c. != (returns true if not equal to)
+d  !== (returns true if 'strictly' not equal to)
+e. >= (greater than or equal to)
+f. <= (lesser than or equal to)
+g. > (greater than)
+h. < (lesser than)
+
+
+4.LOgical operator:
+a.logical and (&&)
+b.LOgical or (||)
+c.logical not (!)
+
+5.Special Operators
+a.?: -->condition
+b., -->comma
+c. new --> new instance object
+d. delete --> delete the property/objects
+e.in --> check the property
+f.typeof --> check the data type object of which the variable is holding a value 
+
+
+6.Ternary operators
+syntax:-
+Var_name=if(condition)?expression if true:expression if false
+
+eg:- 
+let a=Number(prompt("Enter the value: ))
+let result=if(a>0)?'Number greater than 0 or a positive Number':'Number lesser than 0 or a negative number'
+console.log(result)

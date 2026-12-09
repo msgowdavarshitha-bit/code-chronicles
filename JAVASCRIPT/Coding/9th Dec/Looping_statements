@@ -1,0 +1,11 @@
+Looping statements
+
+1. For loop
+a.for in  --> to access the index of each element
+b.for of  --> to access the elements itself
+c.for each
+
+
+2.While Loop
+a.while loop :- execute if the while condition is true
+b.do-while loop:- execute if the while condition is false atleast one time what is there in a do statement
