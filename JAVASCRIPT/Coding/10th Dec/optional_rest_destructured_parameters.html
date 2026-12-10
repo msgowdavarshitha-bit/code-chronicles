@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function greet(name,age){
+            console.log(name,age)
+            
+        }
+        greet("Raama")
+
+        // Rest parameter
+        function number(...n){
+            console.log(n)
+        }
+        number(1,20,18,10,11)
+
+
+        //destructured parameter
+        function destructed({product,brand}){
+            console.log(product,brand)
+        }
+        destructed({product:"M",brand:"N"})
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function payment(callback){
+            console.log("Payment is done")
+            callback()
+        }
+        function order(){
+            console.log("Order confirmed")
+        }
+        payment(order)  // once the payment is done then the order should be confirmed 
+
+
+        // Calculator
+        function calculator(callback){
+            callback(a,b)
+        }
+        function add(a,b){
+            console.log(a+b)
+        }
+        let a=10
+        let b=20
+        calculator(add)
+    </script>
+</body>
+</html>
