@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function add1(a){
+            return function add2(b){
+                return function add3(c){
+                    return a+b+c
+
+                }
+            }
+        }
+        console.log(add1(5)(12)(10))
+
+
+
+        ///ARROW function
+        const add = e => f => e+f
+        console.log(add(2)(3))
+
+
+        ///ARROW function by passing multiple values/function
+        const add2 = (a,b) => (c,d) => a+b+c+d
+        console.log(add2(2,3)(2,2))
+
+    </script>
+</body>
+</html>

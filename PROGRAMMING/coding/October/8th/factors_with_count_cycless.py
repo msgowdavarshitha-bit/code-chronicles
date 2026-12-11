@@ -51,7 +51,7 @@ factors(n)
 print("\n")
 print("**"*10)
 
-print("write a program to count thr enum of cycles taken to display/ count the factor of a given number")
+print("write a program to count the num of cycles taken to display/ count the factor of a given number")
 
 
 def count(n):

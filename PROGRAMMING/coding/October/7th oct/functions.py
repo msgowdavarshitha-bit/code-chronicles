@@ -30,7 +30,7 @@ print("Functions")
 
 def divNum(num,deno):
     rem=num%deno
-    return deno
+    return rem
 res=divNum(10,3)
 print(res)
 res=divNum(res,20)

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <Script>
+        function outer(){
+            console.log("Entering outer")
+            function inner(){
+                console.log("Entering and leaving inner")
+            }
+            return inner   // to call should return 
+        }
+        let result=outer()
+        result()
+    </Script>
+</body>
+</html>
+// calling the inner function outer the outer function known as closure 

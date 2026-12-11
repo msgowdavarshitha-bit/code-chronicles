@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //1. length
+        //length is used to define six=ze of a length of array elements
+        arr1=[1,9,3,4,5,43,0]
+        console.log("1.length")
+        console.log(arr1.length)
+
+        //2. toString
+        //used to convert the array elements to its string representation separated by comma
+        arr2=[2,43,9.2,0,"ji"]
+        console.log("2.toString")
+        console.log(arr2.toString())
+
+        //3. join()
+        //used to convert the array elements to its string representation and link/join each element with specified element/symbol
+        arr3=[2,43,9.2,0,"ji"]
+        console.log("3.join")
+        console.log(arr3.join("#"))
+
+        //4.pop()
+        //To remove and return the last value/element from the array
+        arr4=[2,43,9.2,0,"ji"]
+        console.log("4.pop")
+        console.log(arr4.pop())   // return the element which is remover that is last element
+        console.log(arr4)   //remaining array
+
+
+         //5.push()
+        //To add and return the last value/element and its index to the array
+        arr4=[2,43,9.2,0,"ji"]
+        console.log("5.push")
+        console.log(arr4.push(10))   // return the element which is remover that is last element
+        console.log(arr4)   //remaining array
+
+        //6.shift()
+        //To remove and return the first value/element to the array
+        arr6=[2,43,9.2,0,"ji"]
+        console.log("6.Shift")
+        console.log(arr6.shift(10))   // return the element which is remover that is first element
+        console.log(arr6)   //remaining array
+
+        //7.unshift()
+        //To add value/element to the first of array
+        arr7=[2,43,9.2,0,"ji"]
+        console.log("7.Unshift")
+        console.log(arr7.unshift(205))   // return the element which is added that is last element
+        console.log(arr7)   //remaining array
+
+        //8.slice()
+        // accessing multiple values from array
+        arr7=[2,43,9.2,0,"ji"]
+        console.log("9.Slice")
+        console.log(arr7.slice(1,4))
+
+
+        
+    </script>
+</body>
+</html>
