@@ -37,7 +37,6 @@ def display(n):
     print(n,end=" ")
     display(n-1)
    
-    return
 
 n=int(input("Enter the number: "))
 display(n)

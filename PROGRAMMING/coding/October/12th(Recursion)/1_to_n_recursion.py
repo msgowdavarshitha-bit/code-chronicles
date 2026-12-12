@@ -9,7 +9,7 @@ def display(n):
     display(n-1)
     print(n,end=" ")
     n-=1
-    return
+    
 
 n=int(input("Enter the number: "))
 display(n)

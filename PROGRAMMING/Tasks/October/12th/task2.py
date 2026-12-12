@@ -21,3 +21,5 @@ def series(n,temp):
 
 n=int(input("Enter the number: "))
 series(n,1)
+
+print("\n")
