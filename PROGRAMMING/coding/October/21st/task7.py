@@ -3,7 +3,7 @@ n=int(input("Enter the number: "))
 noc=1
 
 for i in range(1,n*2):
-    for k in range(1,noc+1):
+    for k in range(1,noc):
         print(" ",end="")
     for j in range(noc,n+1):
         print(j,end="")

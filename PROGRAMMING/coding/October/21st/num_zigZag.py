@@ -20,3 +20,9 @@ for i in range(1,n+1):
     print()
 
     count_Decrement=count_Decrement+n  # once the odd row done calculate first element of the even row
+
+
+# 1 2 3 4 
+# 8 7 6 5 
+# 9 10 11 12 
+# 16 15 14 13 
