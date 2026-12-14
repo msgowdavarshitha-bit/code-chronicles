@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let person={name:"Raama",age:22,place:"BNG",
+        greet : function(a,b){
+            console.log("Good morning")
+            console.log(a*b)
+        }
+    }
+    person.greet(1,8)
+    console.log(person.name)
+    console.log(person)
+    // console.log(person.items())   --> see how can we do
+
+
+
+    //Adding the properties to the existing objects
+    person.height=5.5
+    console.log(person.height)
+    console.log(person)
+
+    //accessing the properties from the object '2'
+    console.log(person['name'])
+    console.log(person['name'],person['age'])
+
+    //update replace the value
+    name="Hanuman"
+    console.log(person.name)
+    console.log(person)
+
+    //deleting the property in the objects along with key value pair using delete keyword
+    delete person.age 
+    console.log(person)
+
+    </script>
+</body>
+</html>

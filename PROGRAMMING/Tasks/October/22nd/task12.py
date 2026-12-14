@@ -28,3 +28,18 @@ for i in range(1,n*2):
 #   3 3 
 #  2 2 2 
 # 1 1 1 1 
+
+
+print("NEW")
+nor=1
+for i in range(1,n*2):
+    for k in range(1,nor):
+        print("-",end="")
+    for j in range(nor,n+1):
+        print(nor,end=" ")
+   
+    print()
+    if i<n:
+        nor+=1
+    else:
+        nor-=1

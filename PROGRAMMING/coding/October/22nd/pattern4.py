@@ -11,3 +11,8 @@ for i in range(n,1-1,-1):
 # d c b 
 # d c 
 # d 
+
+# for i in range(n,1-1,-1):
+#     for j in range(n,n-i,-1):
+#         print(chr(96+j),end=" ")
+#     print()
