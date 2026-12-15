@@ -1,0 +1,33 @@
+1.How to sort a number array in ascending order
+2.unsort_array=[10,4,29,34,63,3,87,72]   can use sort and display in web 
+3.How to sort number,array in descending order using same array
+4. how to sort given array of the string (character wise)
+months=[jan,feb,march,april,may,june,july] ==> [a,f,j,july,june,march,may](output)
+
+5. how to find unique values in an array  (use filter)
+array=[10,4,5,65,34,23,85,10,34,4,5] ==> [10,4,5,65,34,23,85,10] --> remove duplicates
+
+6. How to find unique value from an array in a sorted order 
+array=[23,45,64,67,23,45,98,75,69]--> unique + ascending sorted array
+
+7.How to find the maximum value in a numbered array (use reduce)
+array=[5,45,154,163,87,72,98,12,10]  -->163
+
+8.How to find the minimum value in a numbered array (use reduce)
+array=[5,45,154,163,87,72,98,12,10]  -->5
+
+9.How to make a sentence out of a given array(join)
+array=[welcome,to,kgs]
+
+10.Given an array of strings reverse each word in a sentence
+array="I love js" --> sj evol
+
+11.HOw can we combine 2 arrays into a 3rd array using spread operator [rest operator]
+
+var a1=[1]
+var a2=[10]
+var a3=[...]a1+[...]a2
+
+var a1=[1]
+var a2=[10]
+var a3=a1+","+a2

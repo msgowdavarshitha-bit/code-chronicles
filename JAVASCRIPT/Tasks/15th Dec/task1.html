@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //TASK 1
+        let array1=[1,9,0,-1,10,89,23,5,22,18]
+        console.log(array1.sort((a,b)=>a-b))
+
+        //TASK 2
+        //2.unsort_array=[10,4,29,34,63,3,87,72]   can use sort and display in web
+        let array2=[1,9,0,-1,10,89,23,5,22,18]
+        document.write(array2.sort((a,b)=>a-b))
+
+        //TASK 3
+        //3.How to sort number,array in descending order using same array
+        let array3=[1,9,0,-1,10,89,23,5,22,18]
+        document.write(array3.sort((a,b)=>b-a))
+
+        //TASK 4
+        //4. how to sort given array of the string (character wise)
+        let months=['jan','feb','march','april','may','june','july'] 
+        console.log(months.sort())
+
+        //TASK 5
+        //5. how to find unique values in an array  (use filter)
+        //array=[10,4,5,65,34,23,85,10,34,4,5] ==> [10,4,5,65,34,23,85,10] --> remove duplicates
+        let array=[10,4,5,65,34,23,85,10,34,4,5]
+
+
+        //TASK 6
+        //6. How to find unique value from an array in a sorted order 
+        //array=[23,45,64,67,23,45,98,75,69]--> unique + ascending sorted array
+
+
+        //TASK 7
+        //7.How to find the maximum value in a numbered array (use reduce)
+        //array=[5,45,154,163,87,72,98,12,10]  -->163
+
+        let arr = [10, 45, 2, 89, 23, 5];
+
+        let largest = arr.reduce((max, current) => {
+        return current > max ? current : max;
+        });
+        console.log("Largest:", largest);
+
+
+        //TASK 8
+        //8.How to find the minimum value in a numbered array (use reduce)
+        //array=[5,45,154,163,87,72,98,12,10]  -->5
+        let arr1 = [10, 45, 2, 89, 23, 5];
+
+        let smallest = arr.reduce((min, current) => {
+        return current < min ? current : min;
+        });
+        console.log("Largest:", smallest);
+
+
+
+        //TASK 9
+        //9.How to make a sentence out of a given array(join)
+        let array_1=['welcome','to','kgs']
+        console.log(array_1.join(" "))
+
+        //TASK 10
+        //10.Given an array of strings reverse each word in a sentence
+        //array="I love js" --> sj evol
+        let array_2="I love js"
+        l=length.array_2-1
+        for(i=l;i<=0;i--){
+            console.log(array_2[i])
+        }
+
+    </script>
+</body>
+</html>
+
+

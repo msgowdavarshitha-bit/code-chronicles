@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str1="hello"
+        console.log(str1.toUpperCase())
+
+        let str2="hello"
+        console.log(str2.toLowerCase())
+
+        let str3="    vasha   "
+        console.log(str3.trim())
+
+        let str4="    vasha   "
+        console.log(str4.trimStart())
+
+        let str5="    vasha   "
+        console.log(str5.trimEnd())
+
+        let str6="raama is sleeping"
+        console.log(str6.slice(--8,13))       //slicing  do not  support negative indexing
+        console.log(str6.substring(8,13))   //is same as a slicing but do support negative indexing
+
+        //starts with is not a case sensitive
+        let str7="Im working"
+        console.log(str7.startsWith("i"))
+        console.log(str7.startsWith("I"))   // check the string startswith
+        console.log(str7.endsWith("i"))     // check the string endswith
+        console.log(str7.endsWith("g"))     // check the string endswith
+        console.log(str7.indexOf("i"))      // returns the index of the given character
+        console.log(str7.charAt(8))   // at index value element character returns
+        console.log(str7.charCodeAt(12))  // at index value element's unique-code value
+        console.log(str7.includes("i")) //check string includes 
+
+    </script>
+</body>
+</html>
