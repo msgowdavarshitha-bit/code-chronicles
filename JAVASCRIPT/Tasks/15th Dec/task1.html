@@ -8,23 +8,39 @@
 <body>
     <script>
         //TASK 1
+        //1.How to sort a number array in ascending order
         let array1=[1,9,0,-1,10,89,23,5,22,18]
         console.log(array1.sort((a,b)=>a-b))
+
+
+
 
         //TASK 2
         //2.unsort_array=[10,4,29,34,63,3,87,72]   can use sort and display in web
         let array2=[1,9,0,-1,10,89,23,5,22,18]
         document.write(array2.sort((a,b)=>a-b))
 
+        //HTML and CSS 
+
+
         //TASK 3
         //3.How to sort number,array in descending order using same array
         let array3=[1,9,0,-1,10,89,23,5,22,18]
         document.write(array3.sort((a,b)=>b-a))
 
+
+
+
+
+
         //TASK 4
         //4. how to sort given array of the string (character wise)
         let months=['jan','feb','march','april','may','june','july'] 
         console.log(months.sort())
+
+
+
+
 
         //TASK 5
         //5. how to find unique values in an array  (use filter)
@@ -32,9 +48,18 @@
         let array=[10,4,5,65,34,23,85,10,34,4,5]
 
 
+
+
+
         //TASK 6
         //6. How to find unique value from an array in a sorted order 
         //array=[23,45,64,67,23,45,98,75,69]--> unique + ascending sorted array
+
+
+
+
+
+        
 
 
         //TASK 7
@@ -47,6 +72,12 @@
         return current > max ? current : max;
         });
         console.log("Largest:", largest);
+
+
+
+
+
+
 
 
         //TASK 8
@@ -66,14 +97,57 @@
         let array_1=['welcome','to','kgs']
         console.log(array_1.join(" "))
 
+
+
+
+
         //TASK 10
         //10.Given an array of strings reverse each word in a sentence
         //array="I love js" --> sj evol
+        let str = "I love js";
+        let rev = "";
+
+        for (let i = str.length - 1; i >= 0; i--) {
+            rev = rev + str[i];
+        }
+        console.log(rev);
+
+        //My approach
         let array_2="I love js"
         l=length.array_2-1
-        for(i=l;i<=0;i--){
-            console.log(array_2[i])
+        //a --> third variable
+        for(i=l;i>=0;i--){
+            console.log(array_2[i]) // a=a+str[i] --> update the reversed
         }
+        //this is also correct but the to store the reversed one i didn't used the third variable
+
+
+
+
+
+
+        //TASK 11
+        //11.HOw can we combine 2 arrays into a 3rd array using spread operator [rest operator(...)]
+        function spread_operator(n1,n2){
+            let result=[...n1,...n2]
+            console.log(result)
+        }
+        spread_operator([1,23,10],[12,90,11,8])
+
+
+        //OR   --- THIS ACTS LIKE A CONCATENATION OF ARRAY ONE AFTER ANOTHER
+        var a1=[1]
+        var a2=[10]
+        var a3=[...a1]+[...a2]
+        console.log(a3)
+
+
+        //OR  --> THIS ACTS AS A APPEND OF SECOND ARRAY TO THE END OF THE FIRST ARRAY
+        var a1=[1]
+        var a2=[10]
+        var a3=a1+","+a2
+        console.log(a3)
+
 
     </script>
 </body>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Welcome</h2>
+    <p id="result"></p>
+    <script>
+        //take input from user and print sum in html document using document
+
+        //2input, sum, print sum in web browser
+
+        const a=Number(prompt("Enter the first number: "))
+        const b=Number(prompt("Enter the second number: "))
+        function addition(a,b){
+            let sum=a+b
+            document.getElementById('result').innerText="The sum of 2 numbers entered is:",sum
+            // document.write("The sum of 2 numbers entered is: ",a+b)
+        }
+        addition(a,b)
+
+    </script>
+</body>
+</html>

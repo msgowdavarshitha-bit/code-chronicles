@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container"></div>
+    <div id="container"></div>
+    <div class="container"></div>
+    <script>
+        //1.getElement by id
+        const result=document.getElementById("container")
+        console.log(result)
+
+
+        //2. get element by class name
+        const result1=document.getElementsByClassName("container")
+        console.log(result1)
+
+        //3.query selector
+        const result2=document.querySelector(".container")
+        console.log(result2)
+
+
+         //4.query selectall
+        const result3=document.querySelectorAll(".container")
+        console.log(result3)
+    </script>
+</body>
+</html>

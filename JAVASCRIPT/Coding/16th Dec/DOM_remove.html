@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container"></div>
+    <h1 id="hi">This is the old content</h1>
+    <script>
+        const a=document.createElement('h1') // in paragraph-->p, in italic--->i
+        a.innerText='Very good morning'
+        document.getElementById('container').appendChild(a)
+        document.getElementById('hi').remove()  // The h1 tag will be removed
+
+       
+    </script>
+</body>
+</html>
