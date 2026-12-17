@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container"></div>
+    <script>
+        let hd1=document.createElement('h1')
+        hd1.setAttribute('id','one')
+        hd1.innerText="I'm vasrhitha"
+
+        
+        let hd2=document.createElement('h1')
+        hd2.setAttribute('id','two')
+        hd2.innerText="I'm Mithun"
+
+
+        document.getElementById('container').appendChild(hd1)
+        document.getElementById('container').appendChild(hd2)
+        document.getElementById('container').appendChild(hd2).style.backgroundColor="green"
+
+        hd1.removeAttribute('id')  /// so now the value of the attribute of id of the hd1 only gets removed
+    </script>
+</body>
+</html>

@@ -10,21 +10,21 @@
     <div id="container"></div>
     <div class="container"></div>
     <script>
-        //1.getElement by id
+        //1.getElement by id  (must be id, single id is selected)
         const result=document.getElementById("container")
         console.log(result)
 
 
-        //2. get element by class name
+        //2. get element by class name (must be class, all classes selected)
         const result1=document.getElementsByClassName("container")
         console.log(result1)
 
-        //3.query selector
+        //3.query selector (can be id/class, select single id/class)
         const result2=document.querySelector(".container")
         console.log(result2)
 
 
-         //4.query selectall
+         //4.query selectall  (can be id/class, select all id/class)
         const result3=document.querySelectorAll(".container")
         console.log(result3)
     </script>

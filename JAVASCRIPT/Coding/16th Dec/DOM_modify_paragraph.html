@@ -6,11 +6,14 @@
     <title>Document</title>
 </head>
 <body>
-    <p id='one'>Hello</p>
-        <button onclick="ChangeContent()">Click Here</button> 
+    // set the id to one
+    <p id='one'>Hello</p>   
+        //onclick is the event handler which when click on it the other content which is written to it will get executed
+        <button onclick="ChangeContent()">Click Here</button>  
     <script>
         
         function ChangeContent(){
+            //get the element by id then user innerText if it is text 'OR' if it is HTML element mention the HTML element itself
             document.getElementById('one').innerHTML="<h1>Hi Hello</h1>"
             
         }
