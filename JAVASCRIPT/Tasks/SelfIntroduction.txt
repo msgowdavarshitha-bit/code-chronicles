@@ -1,0 +1,15 @@
+Good morning/evening/afternoon
+
+I'm Varshitha M S form hassan, I recently graduated with B.E in computer science and engineering from Government engineering college, M H Halli.
+
+I'm currently working as a software engineer intern at Kaizentrix global solutions, where I'm breaking down the problems, building logics and solution along with debugging and resolving. Where i'm actually improving my problem solving and logical thinking capabilities along with upskilling by solving the scenario based problems 
+
+my previous internship was at contriver in the domain of machine learning and generative AI where I solved the real world problems and projects and lead the team as a project team lead throughtout the internship
+
+my technical skills include python, and front-end technologies like HTML and CSS, backend technologies such as javascript and REST API, Database is MongoDB and to maintain the track of my works and projects I'm using Git version contol and gitHub, and to document my works I'm using LateX and for the deployment of the developed projects I'm been using vercel
+
+Projects:- Problem(situation)--> Task(what have to be done)-->Action(What I have done)-->Result
+
+Interpersonal skills:- Team lead, consistency, upskilling, time management along with what i have done as a proof of saying it 
+
+I'm currently looking for the opportunities to build and upskill in my carrier and contribute and work in a developing and professional environment where I can apply my skills and contribute to the company 

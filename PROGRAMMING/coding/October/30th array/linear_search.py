@@ -21,7 +21,8 @@ arr=intArr()
 target=int(input("ENter the value you want to search"))
 
 print("CReated array: ",arr)
-a=linearSearch(arr,target)
+
+# a=linearSearch(arr,target)
 if linearSearch(arr,target):
     print("Found",target)
 else:
