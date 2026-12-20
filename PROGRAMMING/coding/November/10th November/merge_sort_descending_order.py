@@ -30,7 +30,7 @@ def mergeSortMerging(arr, start, mid, end):
             if i <= mid:
                 res.append(arr[i])
                 i += 1
-            else:
+            elif j<=end:
                 res.append(arr[j])
                 j += 1
 

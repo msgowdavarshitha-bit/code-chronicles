@@ -1,0 +1,90 @@
+JAVASCRIPT DOM – ATTRIBUTE METHODS
+
+These methods are used to add, retrieve, remove, and check HTML
+attributes dynamically using JavaScript.
+
+1.  setAttribute()
+
+Definition: Used to add a new attribute or modify an existing attribute
+of an HTML element.
+
+Syntax: element.setAttribute(“attributeName”, “value”);
+
+Example:
+Hello World
+Explanation: The heading gets a class named “title” and red text.
+
+2.  getAttribute()
+
+Definition: Used to retrieve the value of an HTML element’s attribute.
+
+Syntax: element.getAttribute(“attributeName”);
+
+Example:
+Hello World
+Output: title
+
+Explanation: The getAttribute() method retrieves the value of the class
+attribute.
+
+3.  removeAttribute()
+
+Definition: Used to remove an existing attribute from an HTML element.
+
+Syntax: element.removeAttribute(“attributeName”);
+
+Example:
+
+Explanation: The disabled attribute is removed, so the input field
+becomes enabled.
+
+4.  hasAttribute()
+
+Definition: Used to check whether an HTML element contains a particular
+attribute.
+
+Syntax: element.hasAttribute(“attributeName”);
+
+Example:
+
+Output: true
+
+Return values: - true: The attribute exists. - false: The attribute does
+not exist.
+
+DIFFERENCE BETWEEN THE FOUR METHODS
+
+setAttribute() Purpose: Adds or modifies an attribute. Return value:
+undefined.
+
+getAttribute() Purpose: Retrieves an attribute value. Return value: The
+attribute value, or null if the attribute does not exist.
+
+removeAttribute() Purpose: Removes an attribute. Return value:
+undefined.
+
+hasAttribute() Purpose: Checks whether an attribute exists. Return
+value: true or false.
+
+COMPLETE EXAMPLE – ALL FOUR METHODS
+
+<!DOCTYPE html>
+
+Output: box true false
+
+IMPORTANT INTERVIEW QUESTIONS
+
+1.  What is the use of setAttribute()?
+2.  What is the difference between getAttribute() and hasAttribute()?
+3.  What happens if getAttribute() is used for an attribute that does
+    not exist?
+4.  Can setAttribute() modify an existing attribute?
+5.  How do you remove the disabled attribute dynamically?
+6.  What is the return type of hasAttribute()?
+
+QUICK REVISION
+
+-   setAttribute() – Add or modify an attribute.
+-   getAttribute() – Retrieve an attribute value.
+-   removeAttribute() – Remove an attribute.
+-   hasAttribute() – Check whether an attribute exists.
