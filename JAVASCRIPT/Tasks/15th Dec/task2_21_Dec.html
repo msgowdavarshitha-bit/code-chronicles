@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 12.How to find duplicate elements in a given array? 
+        // === strictly equal to means the unique value, if !=== strictly npt equal to means the duplicate values
+        let array4=[10,4,5,65,34,23,85,10,34,4,5]
+        array4.filter((value, index) => array4.indexOf(value) !== index)
+        console.log(array4)
+
+
+        
+        //13.Given two strings how can you check if the strings are anagram for each other? 
+        //Anagram is like a if each and every character in str1 is present in str2 with same count(No repetition)
+        //Eg:- listen==silent is a anagram
+        var str1=prompt("Enter the first string: ")
+        var str2=prompt("Enter the second string: ")
+
+        var res1=str1.split("").sort().join("");
+        var res2=str2.split("").sort().join("");
+
+        if (res1==res2){
+            document.write("These strings are anagram")
+        }
+        else{
+            document.write("These strings are not an anagram")
+        }
+
+
+
+        //14.Write a program to find palindrome number or not?
+        n=Number(prompt("Enter a number to check palindrome or not: "))
+        function check_palindrome(n,pal){
+            let temp=n
+            while (n>0){
+                digit=n%10
+                pal=(pal*10)+digit
+                n=Math.floor(n/10)
+            }
+            if (temp==pal){
+                return "Its a palindrome"
+            }
+            else{
+                return "Its not a palindrome"
+            }
+
+        }
+        res=check_palindrome(n,0)
+
+        document.write(res)
+
+
+
+
+
+        //15.Write a program to check given string is palindrome or not?
+        let s=prompt("Enter the string you wanted to check whether palindrome or not")
+        function check_palindrome_string(s,temp){
+            let res=s.split("").reverse().join("")
+            if (res==temp){
+                document.write("It is a palindrome")
+            }
+            else{
+                document.write("It is not a palindrome")
+            }
+        }check_palindrome_string(s,s)
+
+
+
+
+
+    </script>
+</body>
+</html>

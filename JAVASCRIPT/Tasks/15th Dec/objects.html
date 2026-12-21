@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //22.How can you combine two objects? 
+        //using rest operator
+        function combine_objects(a,b){
+            let result=[...a]+[...b]
+            console.log(result)
+        }combine_objects([1,2,3,4,34,43],[-1,23,0,543])
+        // we can also create 2 integer array objects using the intArr creation using push as done in previous(2nd largest/smallest)
+
+
+
+
+        //23.How can you uppercase the first character in a string array? 
+        //using uppercase function on the 0th index of the string
+        //slice because if i use toUpper only the first character to upper case is converted to keep the remaining same use slicing
+        var string=prompt("Enter the string: ");
+        var result=string[0].toUpperCase()+string.slice(1);
+        document.write(result);
+
+
+
+
+
+        //24.How can you add an element to an object? 
+        //using push(if to add element to last) OR unshift(if to add element to start)
+        var array=[1,9,-1,0,19,98,22,21,100,11]
+        var element=Number(prompt("Enter the element to be added: "))
+        console.log(array.push(element))
+        console.log(array)
+        console.log(array.unshift(element))
+        console.log(array)
+
+        
+    </script>
+</body>
+</html>

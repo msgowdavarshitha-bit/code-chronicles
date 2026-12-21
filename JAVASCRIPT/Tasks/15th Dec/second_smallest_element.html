@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //17.Write a program to find the second smallest number in an array? 
+
+        function intArr(){
+            let l1=[]
+            while (true){
+                let n=prompt("ENter the elements of the array")
+
+                if (n==null){
+                    break
+                }
+                l1.push(Number(n))
+            }
+            return l1
+        }
+        arr=intArr()
+
+
+        function second_smallest_element(arr){
+            var second_smallest_element=2**31
+            var second_smallest_element_index=-1
+            var first_smallest_element=2**31
+            var first_smallest_element_index=-1
+            
+            for(i=0;i<arr.length;i++){
+                if (arr[i]<first_smallest_element){
+                    second_smallest_element=first_smallest_element
+                    second_smallest_element_index=first_smallest_element_index
+                    first_smallest_element=arr[i]
+                    first_smallest_element_index=i
+                }
+                else if((arr[i]!=first_smallest_element) && (arr[i]<second_smallest_element)){
+                    second_smallest_element=arr[i]
+                    second_smallest_element_index=i
+                }
+            }
+            return [second_smallest_element]
+
+        }
+        let [result]=second_smallest_element(arr)
+        document.write(result)
+    </script>
+</body>
+</html>

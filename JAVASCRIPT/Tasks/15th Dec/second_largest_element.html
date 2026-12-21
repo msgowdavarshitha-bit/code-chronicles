@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function intArr() {
+            var l1 = [];
+
+            while (true) {
+                let n = prompt("Enter array element (Cancel to stop):");
+
+                if (n === null) {
+                    break;
+                }
+
+                l1.push(Number(n));
+            }
+
+            return l1;
+        }
+
+        let arr = intArr();
+
+        function second_largest(arr) {
+            var second_largest_element = -(2**31);
+            var second_largest_element_index = -1;
+            var first_largest_element = -(2**31);
+            var first_largest_element_index = -1;
+
+            for (i = 0; i < arr.length; i++) {
+                if (arr[i] > first_largest_element) {
+                    second_largest_element = first_largest_element;
+                    second_largest_element_index = first_largest_element_index;
+
+                    first_largest_element = arr[i];
+                    first_largest_element_index = i;
+                }
+                else if ((arr[i] != first_largest_element) && (arr[i] > second_largest_element)) {
+                    second_largest_element = arr[i];
+                    second_largest_element_index = i;
+                }
+            }
+
+            return [second_largest_element, second_largest_element_index];
+        }
+
+        let [res1, res2] = second_largest(arr);
+
+        document.write(res1 + " is the second largest element");
+        // document.write("<br>Index: " + res2);
+
+    </script>
+</body>
+</html>
