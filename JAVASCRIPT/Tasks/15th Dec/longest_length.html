@@ -7,7 +7,19 @@
 </head>
 <body>
     <script>
+        //--29.Write a program that takes a sentence as input and returns the longest word in it? 
+        var n=prompt("Enter a sentence: ")
+        var separate=n.split(" ")
+        len=0
+        word=""
+        for(i=0;i<separate.length;i++){
+            if (separate[i].length>len){
+                len=separate[i].length
+                word=separate[i]
+            }
         
+        }
+        console.log(word,"is the word with largest length and found with the length of",len)
     </script>
 </body>
 </html>

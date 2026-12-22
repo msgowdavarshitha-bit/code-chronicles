@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //--31. Write a program for closure is in JavaScript? 
+
+        function input(){
+            var v1=Number(prompt("ENter a number"))
+            var v2=Number(prompt("ENter second number"))
+
+            function add(){
+                var sum=v1+v2
+                console.log(sum)
+            }
+            return add
+        }
+        let result=input()
+        result()
+    </script>
+</body>
+</html>

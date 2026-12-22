@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box1{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="box1" placeholder="="Enter a name">
+    <script>
+        // focus is like when we click on any field to enter data that time background color of the field changes 
+        let box1=document.getElementById('box1')
+        box1.addEventListener(focus,function(){
+            box1.style.backgroundColor="orange"
+        })
+    </script>
+</html>
+
+
+

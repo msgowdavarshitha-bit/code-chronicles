@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box1{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1">BOX1</div>
+    <script>
+        //1. mouse over--> when mouse goes over/on that the color will change
+        //2. mouse out --> when mouse goes out of that then the color will change
+            //Action	                Event
+            // Single click	            click
+            // Double click	             dblclick
+            // Press mouse	            mousedown
+            // Release mouse	        mouseup
+            // Enter element	        mouseover
+            // Leave element	        mouseout
+            // Move mouse	            mousemove
+            // Right click	            contextmenu
+            
+        let box1=document.getElementById('box1')
+        box1.addEventListener('mouseover',function(){
+            box1.style.backgroundColor="orange"
+        })
+    </script>
+</html>
