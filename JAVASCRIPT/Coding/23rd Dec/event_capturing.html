@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="parent">
+        <button id="child">Button</button>
+    </div>
+    <script>
+        //check and learn
+        document.getElementById('parent').addEventListener('click',function(){
+            alert("parent is clicked")
+        },true)
+        document.getElementById('child').addEventListener('click',function(){
+            alert("child is clicked")
+        })
+
+    </script>
+</body>
+</html>

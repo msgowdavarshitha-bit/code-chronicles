@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let person={name:"varshitha",
+                    age:22,
+                    place:"hassan",
+                    greet:function(){
+                        console.log("My name is"+this.name+" and my age is"+this.age+" from"+this.place)
+                        //or 
+                        console.log(`I'm ${this.name} aged ${this.age} from ${this.place}`)
+
+                    }
+        }
+        person.greet()   // while calling use var.greet_function
+        console.log(person.age) // outside also can be used
+    </script>
+</body>
+</html>

@@ -4,7 +4,7 @@ def charArr():
         n=input("Enter: ")
         if n=="":
             return l1
-        l1.append(n[0])
+        l1.append(n)
 
 a=charArr()
 print(a)

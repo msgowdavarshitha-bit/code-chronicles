@@ -13,7 +13,10 @@ def linearSearchIndex(a,target):
     for i in range(0,len(a)):
         if target==a[i]:
             return i
-        else:
-            return -1
+    #return -1 only if it not present in complete array    
+    return -1
 
 a=intArr()
+target=int(input("Enter the element to be searched: "))
+result=linearSearchIndex(a,target)
+print(result)
