@@ -1,9 +1,13 @@
+#1. incrementing for loop
 def strRevLogic1(s):
     nstr=""
     for i in range(0,len(s)):
         nstr=s[i]+nstr
     return nstr
 
+
+
+#2. Recursion
 def strRevLogic2(s,nstr,i):
     if i>=len(s):
         return nstr
@@ -11,24 +15,40 @@ def strRevLogic2(s,nstr,i):
     nstr=s[i]+nstr
     return strRevLogic2(s,nstr,(i+1))
 
+
+
+#3. decrementing for loop
 def strRevLog3(s):
     nstr=""
     for i in range((len(s)-1),0-1,-1):
         nstr=nstr+s[i]
     return nstr
 
+
+
+#4. Recursion
 def strRevLog4(s,nstr,i):
     if i<0:
         return nstr
     nstr=nstr+s[i]
     return strRevLog4(s,nstr,(i-1))
 
+
+
+
+#join and reversed keyword using
 def strRevLog5(s):
     return "".join(reversed(s))
 
+
+
+#using slicing
 def strRevLog6(s):
     return s[::-1]
 
+
+
+#using conversion into list, swapping and while loop and join since it is converted into list  
 def strRevLog7(s):
     l1=list(s)
     i,j=0,len(s)-1

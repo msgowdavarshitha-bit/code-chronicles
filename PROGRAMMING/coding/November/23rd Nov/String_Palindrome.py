@@ -1,3 +1,10 @@
+print("STEPS TO FIND THE STRING PALINDROME")
+#1. Filter the input
+#a. if it is upper case convert it into lower case
+#b. If it is a lower case or a number keep as it is
+#c. If any other other than this like special characters etc remove it(means skip it)
+
+
 def strFilter(s):
     nstr=""
     for i in range(0,len(s)):

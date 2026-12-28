@@ -16,7 +16,7 @@
 #     return nstr+nNum
 
 #using inbuilt function
-def numConversion(s):
+def numConversion(s):                                               
     sumNum=0
     nstr=""
     for i in range(0,len(s)):
