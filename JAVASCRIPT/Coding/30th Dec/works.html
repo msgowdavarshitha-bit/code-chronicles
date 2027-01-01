@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Practice Tasks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #c1cadc;
+            margin: 0;
+            padding: 25px;
+        }
+        h1 {
+            text-align: center;
+            color: #6f6666;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 700px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #00000015;
+        }
+        h2 {
+            color: #3780ee;
+        }
+        button {
+            padding: 10px 16px;
+            margin: 5px;
+            background: #3780ee;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #3780ee;
+        }
+        input {
+            padding: 10px;
+            width: 60%;
+            margin: 5px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+        li {
+            padding: 8px;
+            cursor: pointer;
+        }
+        p {
+            color: #333;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<h1>JavaScript Practical Programs</h1>
+<section>
+    <h2>1. Click Event</h2>
+    <button id="clickBtn">Click Me</button>
+</section>
+
+<section>
+    <h2>2. Event Delegation</h2>
+    <ul id="productList">
+        <li>Mobile</li>
+        <li>Laptop</li>
+        <li>Tablet</li>
+        <li>Keyboard</li>
+        <li>Mouse</li>
+    </ul>
+    <p id="productResult"></p>
+</section>
+
+<section>
+    <h2>3. Callback Function</h2>
+    <button id="callbackBtn">Execute Callback</button>
+</section>
+
+<section>
+    <h2>4. Callback Hell</h2>
+    <button id="callbackHellBtn">Start Food Order</button>
+</section>
+
+<section>
+    <h2>5. Promise</h2>
+    <button id="promiseBtn">Check Promise</button>
+</section>
+
+<section>
+    <h2>6. Promise States</h2>
+    <button id="pendingBtn">Show Pending</button>
+    <button id="fulfilledBtn">Show Fulfilled</button>
+    <button id="rejectedBtn">Show Rejected</button>
+</section>
+
+<section>
+    <h2>7. Async and Await</h2>
+    <button id="asyncBtn">Fetch Data</button>
+</section>
+
+<section>
+    <h2>8. setTimeout</h2>
+    <button id="timeoutBtn">Start Timer</button>
+</section>
+
+<section>
+    <h2>9. setInterval</h2>
+    <button id="intervalBtn">Start Counter</button>
+    <button id="stopBtn">Stop Counter</button>
+    <p id="counter">0</p>
+</section>
+
+<section>
+    <h2>10. Debouncing</h2>
+    <input type="text" id="searchInput"
+           placeholder="Type something to search">
+    <p id="searchResult"></p>
+</section>
+
+<section>
+    <h2>11. Throttling</h2>
+    <button id="throttleBtn">Click Repeatedly</button>
+</section>
+<section>
+    <h2>12. Browser API</h2>
+    <button id="alertBtn">Show Alert</button>
+    <button id="locationBtn">Get My Location</button>
+</section>
+
+<section>
+    <h2>13. Local Storage</h2>
+    <input type="text" id="localName"
+           placeholder="Enter your name">
+    <button id="saveLocal">Save</button>
+    <button id="getLocal">Get Data</button>
+    <button id="removeLocal">Remove Data</button>
+    <p id="localResult"></p>
+</section>
+
+<section>
+    <h2>14. Session Storage</h2>
+    <input type="text" id="sessionName"
+           placeholder="Enter your name">
+    <button id="saveSession">Save</button>
+    <button id="getSession">Get Data</button>
+    <button id="removeSession">Remove Data</button>
+    <p id="sessionResult"></p>
+</section>
+<section>
+    <h2>15. JSON Parse and Stringify</h2>
+    <button id="parseBtn">JSON to Object</button>
+    <button id="stringifyBtn">Object to JSON</button>
+    <p id="jsonResult"></p>
+</section>
+
+<script>
+//  1. CLICK EVENT
+document.getElementById("clickBtn")
+.addEventListener("click", function() {
+    alert("Button clicked successfully!")
+});
+
+// 2. EVENT DELEGATION
+
+document.getElementById("productList")
+.addEventListener("click", function(e) {
+    if (e.target.tagName === "LI") {
+        document.getElementById("productResult")
+        .textContent = "Selected: " , e.target.textContent
+    }
+});
+
+// 3. CALLBACK FUNCTION
+function greetStudent(name, callback) {
+    console.log("Hello " ,name)
+    callback();
+}
+function welcomeMessage() {
+    console.log("Welcome to JavaScript class!")
+}
+document.getElementById("callbackBtn")
+.addEventListener("click", function() {
+    greetStudent("Sandhya", welcomeMessage)
+});
+
+// 4. CALLBACK HELL
+function orderFood(callback) {
+    setTimeout(function() {
+        console.log("Food ordered")
+        callback()
+    }, 1000)
+}
+function prepareFood(callback) {
+    setTimeout(function() {
+        console.log("Food prepared")
+        callback()
+    }, 1000)
+}
+function deliverFood(callback) {
+    setTimeout(function() {
+        console.log("Food delivered");
+        callback()
+    }, 1000)
+}
+document.getElementById("callbackHellBtn")
+.addEventListener("click", function() {
+    orderFood(function() {
+        prepareFood(function() {
+            deliverFood(function() {
+                console.log("Enjoy your food!");
+            })
+        })
+    })
+})
+// 5. PROMISE
+
+document.getElementById("promiseBtn")
+.addEventListener("click", function() {
+    let order = new Promise(function(resolve, reject) {
+        let isDelivered = true
+        if (isDelivered) {
+            resolve("Product delivered successfully")
+        } else {
+            reject("Delivery failed")
+        }
+    });
+    order
+    .then(function(result) {
+        console.log(result)
+    })
+    .catch(function(error) {
+        console.log(error)
+    });
+});
+
+// 6. PROMISE STATES
+document.getElementById("pendingBtn")
+.addEventListener("click", function() {
+    let promise = new Promise(function(resolve, reject) {
+    })
+    console.log("Promise State:", promise)
+})
+
+document.getElementById("fulfilledBtn")
+.addEventListener("click", function() {
+    let promise = Promise.resolve("Success")
+    console.log("Promise State:", promise)
+})
+document.getElementById("rejectedBtn")
+.addEventListener("click", function() {
+    let promise = Promise.reject("Failed")
+    promise.catch(function(error) {
+        console.log("Promise State: Rejected")
+        console.log(error)
+    })
+})
+// 7. ASYNC AND AWAIT
+function fetchData() {
+    return new Promise(function(resolve, reject) {
+        setTimeout(function() {
+            resolve("Student data received")
+        }, 2000)
+    })
+}
+async function getData() {
+    try {
+        console.log("Fetching data...")
+        let result = await fetchData()
+        console.log(result)
+    }
+    catch(error) {
+        console.log("Error:", error)
+    }
+}
+document.getElementById("asyncBtn")
+.addEventListener("click", getData)
+
+// 8. SETTIMEOUT
+document.getElementById("timeoutBtn")
+.addEventListener("click", function() {
+    console.log("Timer started")
+    setTimeout(function() {
+        console.log("Message displayed after 3 seconds")
+    }, 3000)
+})
+// 9. SETINTERVAL
+let count = 0
+let interval
+document.getElementById("intervalBtn")
+.addEventListener("click", function() {
+    if (interval) return
+    interval = setInterval(function() {
+        count++
+        document.getElementById("counter")
+        .textContent = count
+        console.log(count)
+        if (count >= 10) {
+            clearInterval(interval)
+            interval = null
+        }
+    }, 1000)
+})
+document.getElementById("stopBtn")
+.addEventListener("click", function() {
+    clearInterval(interval)
+    interval = null
+    console.log("Counter stopped")
+})
+// 10. DEBOUNCING
+let debounceTimer
+document.getElementById("searchInput")
+.addEventListener("input", function() {
+    clearTimeout(debounceTimer)
+    let value = this.value
+    debounceTimer = setTimeout(function() {
+        document.getElementById("searchResult")
+        .textContent = "Searching for: " + value
+    }, 1000)
+})
+// 11. THROTTLING
+let canExecute = true
+document.getElementById("throttleBtn")
+.addEventListener("click", function() {
+    if (!canExecute) {
+        console.log("Please wait...")
+        return
+    }
+    console.log("Button executed")
+    canExecute = false
+    setTimeout(function() {
+        canExecute = true
+    }, 2000)
+})
+// 12. BROWSER API
+document.getElementById("alertBtn")
+.addEventListener("click", function() {
+    alert("Welcome to JavaScript!")
+})
+document.getElementById("locationBtn")
+.addEventListener("click", function() {
+    if ("geolocation" in navigator) {
+        navigator.geolocation.getCurrentPosition(
+            function(position) {
+                console.log("Latitude:",
+                    position.coords.latitude)
+                console.log("Longitude:",
+                    position.coords.longitude)
+            },
+            function(error) {
+                console.log("Location error:", error.message)
+            }
+        )
+    } else {
+        console.log("Geolocation not supported")
+    }
+})
+// 13. LOCAL STORAGE
+document.getElementById("saveLocal")
+.addEventListener("click", function() {
+    let name = document.getElementById("localName").value
+    localStorage.setItem("studentName", name)
+    document.getElementById("localResult")
+    .textContent = "Data saved successfully"
+})
+document.getElementById("getLocal")
+.addEventListener("click", function() {
+    let result = localStorage.getItem("studentName")
+    document.getElementById("localResult")
+    .textContent = "Stored Name: " + result
+})
+document.getElementById("removeLocal")
+.addEventListener("click", function() {
+    localStorage.removeItem("studentName")
+    document.getElementById("localResult")
+    .textContent = "Data removed"
+})
+// 14. SESSION STORAGE
+document.getElementById("saveSession")
+.addEventListener("click", function() {
+    let name = document.getElementById("sessionName").value
+    sessionStorage.setItem("sessionName", name)
+    document.getElementById("sessionResult")
+    .textContent = "Session data saved"
+})
+document.getElementById("getSession")
+.addEventListener("click", function() {
+    let result = sessionStorage.getItem("sessionName")
+    document.getElementById("sessionResult")
+    .textContent = "Session Name: " + result
+})
+document.getElementById("removeSession")
+.addEventListener("click", function() {
+    sessionStorage.removeItem("sessionName")
+    document.getElementById("sessionResult")
+    .textContent = "Session data removed"
+})
+// 15. JSON PARSE AND STRINGIFY
+// JSON STRING TO OBJECT
+document.getElementById("parseBtn")
+.addEventListener("click", function() {
+    let jsonData = '{"name":"Sandhya","age":25}'
+    let result = JSON.parse(jsonData)
+    console.log(result)
+    document.getElementById("jsonResult")
+    .textContent = "Name: " + result.name +
+                   ", Age: " + result.age
+})
+// OBJECT TO JSON STRING
+document.getElementById("stringifyBtn")
+.addEventListener("click", function() {
+    let student = {
+        name: "Sandhya",
+        age: 25,
+        course: "Python"
+    }
+    let result = JSON.stringify(student)
+    console.log(result)
+    document.getElementById("jsonResult")
+    .textContent = result
+})
+</script>
+</body>
+</html>
