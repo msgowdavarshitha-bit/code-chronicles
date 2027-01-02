@@ -53,12 +53,18 @@
         }
     </style>
 </head>
+
+
 <body>
 <h1>JavaScript Practical Programs</h1>
+
+
 <section>
     <h2>1. Click Event</h2>
     <button id="clickBtn">Click Me</button>
 </section>
+
+
 
 <section>
     <h2>2. Event Delegation</h2>
@@ -72,20 +78,30 @@
     <p id="productResult"></p>
 </section>
 
+
+
 <section>
     <h2>3. Callback Function</h2>
     <button id="callbackBtn">Execute Callback</button>
 </section>
+
+
 
 <section>
     <h2>4. Callback Hell</h2>
     <button id="callbackHellBtn">Start Food Order</button>
 </section>
 
+
+
+
 <section>
     <h2>5. Promise</h2>
     <button id="promiseBtn">Check Promise</button>
 </section>
+
+
+
 
 <section>
     <h2>6. Promise States</h2>
@@ -94,15 +110,24 @@
     <button id="rejectedBtn">Show Rejected</button>
 </section>
 
+
+
+
 <section>
     <h2>7. Async and Await</h2>
     <button id="asyncBtn">Fetch Data</button>
 </section>
 
+
+
+
 <section>
     <h2>8. setTimeout</h2>
     <button id="timeoutBtn">Start Timer</button>
 </section>
+
+
+
 
 <section>
     <h2>9. setInterval</h2>
@@ -111,6 +136,9 @@
     <p id="counter">0</p>
 </section>
 
+
+
+
 <section>
     <h2>10. Debouncing</h2>
     <input type="text" id="searchInput"
@@ -118,15 +146,25 @@
     <p id="searchResult"></p>
 </section>
 
+
+
+
 <section>
     <h2>11. Throttling</h2>
     <button id="throttleBtn">Click Repeatedly</button>
 </section>
+
+
+
+
 <section>
     <h2>12. Browser API</h2>
     <button id="alertBtn">Show Alert</button>
     <button id="locationBtn">Get My Location</button>
 </section>
+
+
+
 
 <section>
     <h2>13. Local Storage</h2>
@@ -138,6 +176,9 @@
     <p id="localResult"></p>
 </section>
 
+
+
+
 <section>
     <h2>14. Session Storage</h2>
     <input type="text" id="sessionName"
@@ -147,6 +188,10 @@
     <button id="removeSession">Remove Data</button>
     <p id="sessionResult"></p>
 </section>
+
+
+
+
 <section>
     <h2>15. JSON Parse and Stringify</h2>
     <button id="parseBtn">JSON to Object</button>
@@ -154,12 +199,20 @@
     <p id="jsonResult"></p>
 </section>
 
+
+
+
+
+
 <script>
 //  1. CLICK EVENT
 document.getElementById("clickBtn")
 .addEventListener("click", function() {
     alert("Button clicked successfully!")
 });
+
+
+
 
 // 2. EVENT DELEGATION
 
@@ -170,6 +223,9 @@ document.getElementById("productList")
         .textContent = "Selected: " , e.target.textContent
     }
 });
+
+
+
 
 // 3. CALLBACK FUNCTION
 function greetStudent(name, callback) {
@@ -183,6 +239,10 @@ document.getElementById("callbackBtn")
 .addEventListener("click", function() {
     greetStudent("Sandhya", welcomeMessage)
 });
+
+
+
+
 
 // 4. CALLBACK HELL
 function orderFood(callback) {
@@ -213,8 +273,12 @@ document.getElementById("callbackHellBtn")
         })
     })
 })
-// 5. PROMISE
 
+
+
+
+
+// 5. PROMISE
 document.getElementById("promiseBtn")
 .addEventListener("click", function() {
     let order = new Promise(function(resolve, reject) {
@@ -233,6 +297,10 @@ document.getElementById("promiseBtn")
         console.log(error)
     });
 });
+
+
+
+
 
 // 6. PROMISE STATES
 document.getElementById("pendingBtn")
@@ -255,6 +323,10 @@ document.getElementById("rejectedBtn")
         console.log(error)
     })
 })
+
+
+
+
 // 7. ASYNC AND AWAIT
 function fetchData() {
     return new Promise(function(resolve, reject) {
@@ -276,6 +348,10 @@ async function getData() {
 document.getElementById("asyncBtn")
 .addEventListener("click", getData)
 
+
+
+
+
 // 8. SETTIMEOUT
 document.getElementById("timeoutBtn")
 .addEventListener("click", function() {
@@ -284,6 +360,11 @@ document.getElementById("timeoutBtn")
         console.log("Message displayed after 3 seconds")
     }, 3000)
 })
+
+
+
+
+
 // 9. SETINTERVAL
 let count = 0
 let interval
@@ -307,6 +388,11 @@ document.getElementById("stopBtn")
     interval = null
     console.log("Counter stopped")
 })
+
+
+
+
+
 // 10. DEBOUNCING
 let debounceTimer
 document.getElementById("searchInput")
@@ -318,6 +404,11 @@ document.getElementById("searchInput")
         .textContent = "Searching for: " + value
     }, 1000)
 })
+
+
+
+
+
 // 11. THROTTLING
 let canExecute = true
 document.getElementById("throttleBtn")
@@ -332,6 +423,10 @@ document.getElementById("throttleBtn")
         canExecute = true
     }, 2000)
 })
+
+
+
+
 // 12. BROWSER API
 document.getElementById("alertBtn")
 .addEventListener("click", function() {
@@ -355,6 +450,12 @@ document.getElementById("locationBtn")
         console.log("Geolocation not supported")
     }
 })
+
+
+
+
+
+
 // 13. LOCAL STORAGE
 document.getElementById("saveLocal")
 .addEventListener("click", function() {
@@ -375,6 +476,12 @@ document.getElementById("removeLocal")
     document.getElementById("localResult")
     .textContent = "Data removed"
 })
+
+
+
+
+
+
 // 14. SESSION STORAGE
 document.getElementById("saveSession")
 .addEventListener("click", function() {
@@ -395,6 +502,11 @@ document.getElementById("removeSession")
     document.getElementById("sessionResult")
     .textContent = "Session data removed"
 })
+
+
+
+
+
 // 15. JSON PARSE AND STRINGIFY
 // JSON STRING TO OBJECT
 document.getElementById("parseBtn")
